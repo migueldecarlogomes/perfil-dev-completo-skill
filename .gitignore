@@ -1,0 +1,5 @@
+# dados reais nunca entram aqui
+config.local.json
+.env
+node_modules/
+*.log
