@@ -41,6 +41,7 @@ O modelo completo, em produção, está em `modelos/portfolio/`; os prints estã
 - **Ícones de stack: logo real, nunca monograma inventado.**
   - Use skillicons.dev (tema escuro), baixados para `public/icones/`.
   - Se o skillicons não tiver o ícone, use o Devicon (MIT) dentro de um quadrado no mesmo estilo: `svg 256x256`, `rect rx=60 fill=#242938`, logo em `x=26 y=26 width=204`.
+  - Quando duas tecnologias têm o mesmo logo oficial (React e React Native usam o mesmo átomo), mantenha o logo e mude a moldura: o React Native fica com o átomo dentro de um celular.
   - Confira cada logo olhando a imagem: "ASP.NET Core", "EF Core", "SQL Server", "React Native", "Azure DevOps" e "Claude Code" já vieram errados.
 - **Logos dos projetos:** tire do repositório (`public/icone-512.png`, `assets/logo*.png`, `*.svg`). Escolha a versão que funciona em fundo escuro.
   - Aparece em todo lugar onde o nome do projeto é título: lista, página do projeto, "Onde eu usei" e cartões do README.
