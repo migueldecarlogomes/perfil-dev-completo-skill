@@ -64,6 +64,8 @@ node scripts/gerar-svgs.mjs ../<usuario>/assets   # gera banner, botões, títul
   - imagens fixas: `raw.githubusercontent.com/<u>/<u>/main/assets/...?v=N`;
   - a imagem que muda todo dia: GitHub Pages (expira em 10 minutos).
   - **Aumente o `?v=N` toda vez que trocar uma imagem**, por causa do cache do GitHub (camo).
+- **Ícones só com `width`, nunca `width` e `height` juntos.** Com os dois, o GitHub coloca um fundo cinza de reserva (`background-color: var(--bgColor-muted)`) atrás da imagem, e um ícone transparente fica com fundo cinza. Ícone quadrado com `width="52"` já fica 52x52, com a mesma área clicável.
+- **Ícones locais** (`assets/stack/*.svg`), iguais aos do portfólio, em vez de skillicons.dev. Tire o quadrado cinza (`#242938`) dos ícones sem cor própria e deixe o fundo transparente. Logos que têm fundo próprio (C#, .NET, TypeScript, Git, Rider, EF Core) ficam como são.
 - **`alt` descritivo** em toda imagem: o texto do README está "preso" dentro dos SVGs, então o `alt` é o que leitores de tela e buscadores leem.
 - **Nada de** contador de visitas, troféus, GIFs ou estatísticas genéricas (github-readme-stats).
 - Esconda os repositórios fracos (tornar privado). **Peça confirmação de cada um.**
