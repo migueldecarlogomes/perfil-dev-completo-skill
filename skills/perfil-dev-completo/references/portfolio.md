@@ -11,6 +11,7 @@ O modelo completo, em produção, está em `modelos/portfolio/`; os prints estã
   - `perfil.ts`: nome, cargo, cidade, links, resumo, experiência e as "rotas" do bloco de API do topo;
   - `projetos.ts`: o tipo `Projeto`, com os campos abaixo;
   - `stack.ts`: cada tecnologia com slug, nome, categoria, ícone e textos de "como eu uso";
+  - `en.ts`: tradução natural em inglês de `perfil`, `experiencia`, `rotasApi`, `categorias`, `projetos` e `stack`, usada pelo seletor `PT | EN` sem mexer nos arquivos base;
   - `contribuicoes.json` e `github.json`: gerados por script (veja `contribuicoes-ao-vivo.md`).
 - **Campos de `Projeto`:** `slug`, `nome`, `logo`, `visibilidade` ("Público" | "Privado" | "Interno"), `tipo`, `periodo`, `resumo`, `problema`, `solucao[]`, `areas?[]` (entregas de estágio em grupos), `destaquesTecnicos[]`, `stack[]`, `links[]`, `observacao` e `contribuicoes`.
 - **Páginas** (todas com `generateStaticParams`):
@@ -19,13 +20,17 @@ O modelo completo, em produção, está em `modelos/portfolio/`; os prints estã
   - `/stack/` e `/stack/[slug]/`: "Onde eu usei" (projetos) e "Também em …";
   - `/contribuicoes/`: calendário ao vivo, barras por mês e lista por projeto.
 - **Componentes:**
+  - `Idioma`: contexto cliente com `useSyncExternalStore` (padrão `"pt"` no build estático, sem erro de hidratação nem `setState` em `useEffect`), salva no `localStorage`, aceita `?lang=en` / `?lang=pt` na URL e atualiza `document.documentElement.lang`;
   - `LinhaProjeto`: linha larga e clicável com logo, nome, resumo e até 6 ícones;
   - `IconeTec`;
   - `Resposta`: abas de "rotas de API" falsas que mostram JSON colorido. É o elemento de assinatura para dev back-end;
   - `Calendario`;
   - `ContribuicoesAoVivo`;
   - `Barras`;
-  - `Cabecalho` e `Rodape`.
+  - `Cabecalho` (com seletor discreto `PT | EN` que troca o botão Currículo/Resume para o PDF no idioma escolhido; o nome no topo volta para `/` nas páginas internas e leva ao GitHub quando já está na home) e `Rodape`.
+- **Idioma (PT padrão + EN opcional):**
+  - Português é o padrão no HTML estático; páginas que exportam `metadata` ou `generateStaticParams` ficam como Server Components e delegam a renderização traduzida para um `Conteudo.tsx` cliente na mesma pasta.
+  - Mantenha os `id` das seções de `/stack/` (`#back-end`, `#banco-de-dados`, `#front-end`, `#ferramentas`) sempre nos slugs originais, para não quebrar os links do README do GitHub quando o site estiver em inglês.
 
 ## Design (o que o usuário aprovou e o que rejeitou)
 

@@ -2,7 +2,7 @@
 
 Skill para agentes de IA (Claude Code, GitHub Copilot, Cursor, Codex e outros) que monta, do zero ou atualizando o que já existe, a presença profissional inteira de um dev. Tudo fica ligado entre si:
 
-- **Portfólio** em Next.js com tema próprio, uma página por projeto e por tecnologia, publicado no GitHub Pages.
+- **Portfólio** em Next.js com tema próprio, seletor **PT / EN** (incluindo troca automática do PDF do currículo), uma página por projeto e por tecnologia, publicado no GitHub Pages.
 - **README de perfil do GitHub** com tipografia em SVG, botões e ícones de stack. Toda imagem leva ao portfólio.
 - **Calendário de contribuições que se atualiza sozinho**, no site (ao vivo, pela API pública do GitHub) e no README (gerado de novo todo dia pelo deploy).
 - **Currículo** em PDF de 1 página, compatível com ATS, também em inglês, e **revisão de currículo**.
