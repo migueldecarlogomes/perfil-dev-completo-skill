@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Tema escuro próprio: noite índigo, texto lilás claro e o roxo do .NET como destaque */
+/* Tema escuro próprio: fundo quase preto puxado para o vinho, texto claro e vermelho como destaque */
 @theme inline {
   --color-papel: #100c0d;
   --color-papel-2: #221617;

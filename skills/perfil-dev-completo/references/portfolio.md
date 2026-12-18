@@ -31,12 +31,12 @@ O modelo completo, em produção, está em `modelos/portfolio/`; os prints estã
 
 - **Rejeitado: imitar o GitHub.** O usuário achou estranho ("parece que eu tô e não tô"). O site tem que ter identidade própria.
 - **Aprovado: tema escuro com uma cor forte.** Os tokens de `globals.css` do modelo são:
-  - fundos: papel `#0d0b17`, cartão `#15121f`, papel-2 `#1c1830`;
-  - textos: tinta `#eeebf8`, suave `#a7a1c4`;
-  - linhas: `#2a2640`;
-  - destaque: violeta `#9d85ff`, botão `#6845f0`.
+  - fundos: papel `#100c0d`, cartão `#181213`, papel-2 `#221617`;
+  - textos: tinta `#f6eeee`, suave `#bba7a8`;
+  - linhas: `#302223`;
+  - destaque: vermelho `#ff6b70`, botão `#d7263d`.
 
-  Para outro usuário, escolha outra cor de destaque, pensando no mundo dele, com a skill `frontend-design`. Não copie o violeta.
+  Para outro usuário, escolha outra cor de destaque, pensando no mundo dele, com a skill `frontend-design`. Não copie o vermelho.
 - **Fontes:** Bricolage Grotesque (títulos, bold, `letter-spacing -0.035em`, `line-height .95`), Instrument Sans (texto) e JetBrains Mono (código). Carregue com `next/font/google`.
 - **Ícones de stack: logo real, nunca monograma inventado.**
   - Use skillicons.dev (tema escuro), baixados para `public/icones/`.
